@@ -1,6 +1,6 @@
 # Calculator 🧮
 
-A Python terminal calculator with 8 operations including
+A Python calculator with 8 operations including
 power, square root, percentage and modulus. Built as part
 of my AI/ML engineering learning journey.
 
